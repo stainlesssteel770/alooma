@@ -2,39 +2,39 @@
   "version": 1,
   "inventory": {
     "tree-mirror": {
-      "qty": 1416,
+      "qty": 1356,
       "threshold": 1000
     },
     "colored-clay-tool-tray": {
-      "qty": 116,
+      "qty": 106,
       "threshold": 1000
     },
     "white-clay": {
-      "qty": -24,
+      "qty": -84,
       "threshold": 1000
     },
     "grass-pack-of-6": {
-      "qty": 224,
+      "qty": 214,
       "threshold": 1000
     },
     "double-sided-tape": {
-      "qty": 112,
+      "qty": 92,
       "threshold": 1000
     },
     "bm-name-labels": {
-      "qty": 2109,
+      "qty": 2049,
       "threshold": null
     },
     "bm-placemat": {
-      "qty": 309,
+      "qty": 249,
       "threshold": null
     },
     "grass-template": {
-      "qty": 1666,
+      "qty": 1606,
       "threshold": null
     },
     "bm-instructions": {
-      "qty": 901,
+      "qty": 841,
       "threshold": null
     },
     "tambourines": {
@@ -70,11 +70,11 @@
       "threshold": null
     },
     "jca-frame": {
-      "qty": 1062,
+      "qty": 1056,
       "threshold": 1000
     },
     "clay-tray-a": {
-      "qty": 18,
+      "qty": 17,
       "threshold": null
     },
     "clay-tray-b": {
@@ -82,27 +82,27 @@
       "threshold": null
     },
     "jca-embellishment-tray": {
-      "qty": 213,
+      "qty": 212,
       "threshold": null
     },
     "bag-with-tools": {
-      "qty": 85,
+      "qty": 84,
       "threshold": null
     },
     "jca-placemats": {
-      "qty": -159,
+      "qty": -165,
       "threshold": null
     },
     "parchment-paper": {
-      "qty": 722,
+      "qty": 716,
       "threshold": null
     },
     "jca-templates": {
-      "qty": 1117,
+      "qty": 1111,
       "threshold": null
     },
     "jca-instructions": {
-      "qty": 357,
+      "qty": 355,
       "threshold": null
     },
     "wood-board": {
@@ -238,27 +238,451 @@
       "threshold": null
     },
     "scissors": {
-      "qty": 1120,
+      "qty": 1090,
       "threshold": null
     },
     "tacky-glue": {
-      "qty": 1908,
+      "qty": 1878,
       "threshold": null
     },
     "permanent-markers": {
-      "qty": 92,
+      "qty": 82,
       "threshold": null
     },
     "dreidel-cutter": {
-      "qty": -39,
+      "qty": -40,
       "threshold": null
     },
     "dreidel-template": {
-      "qty": -234,
+      "qty": -240,
       "threshold": null
     }
   },
   "history": [
+    {
+      "id": "hmx3o2ul0hidrj",
+      "ts": "2026-11-30T19:34:29.460Z",
+      "type": "packed",
+      "title": "Packed Judaic Clay-Art — 6 kits (JCA-6)",
+      "effects": [
+        {
+          "item": "jca-frame",
+          "delta": -6
+        },
+        {
+          "item": "clay-tray-a",
+          "delta": -1
+        },
+        {
+          "item": "clay-tray-b",
+          "delta": 0
+        },
+        {
+          "item": "jca-embellishment-tray",
+          "delta": -1
+        },
+        {
+          "item": "bag-with-tools",
+          "delta": -1
+        },
+        {
+          "item": "jca-placemats",
+          "delta": -6
+        },
+        {
+          "item": "parchment-paper",
+          "delta": -6
+        },
+        {
+          "item": "jca-templates",
+          "delta": -6
+        },
+        {
+          "item": "jca-instructions",
+          "delta": -2
+        },
+        {
+          "item": "dreidel-cutter",
+          "delta": -1
+        },
+        {
+          "item": "dreidel-template",
+          "delta": -6
+        }
+      ],
+      "undone": false,
+      "craftId": "jca",
+      "kits": 6,
+      "recipe": [
+        {
+          "item": "jca-frame",
+          "name": "Frame",
+          "qty": 6,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "clay-tray-a",
+          "name": "Clay Tray A",
+          "qty": 1,
+          "per6": 1,
+          "per": 6
+        },
+        {
+          "item": "clay-tray-b",
+          "name": "Clay Tray B",
+          "qty": 0,
+          "per6": 0,
+          "per": 6
+        },
+        {
+          "item": "jca-embellishment-tray",
+          "name": "JCA Embellishment Tray",
+          "qty": 1,
+          "per6": 1,
+          "per": 6
+        },
+        {
+          "item": "bag-with-tools",
+          "name": "Bag with Tools",
+          "qty": 1,
+          "per6": 1,
+          "per": 6
+        },
+        {
+          "item": "jca-placemats",
+          "name": "JCA Placemats",
+          "qty": 6,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "parchment-paper",
+          "name": "1/2 Parchment Paper",
+          "qty": 6,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "jca-templates",
+          "name": "Templates",
+          "qty": 6,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "jca-instructions",
+          "name": "JCA Instructions",
+          "qty": 2,
+          "per6": 2,
+          "per": 6
+        },
+        {
+          "item": "dreidel-cutter",
+          "name": "Dreidel cutter",
+          "qty": 1,
+          "per6": 1,
+          "per": 6
+        },
+        {
+          "item": "dreidel-template",
+          "name": "Dreidel template",
+          "qty": 6,
+          "per6": 6,
+          "per": 6
+        }
+      ]
+    },
+    {
+      "id": "hmx3o2ul0epuq1",
+      "ts": "2026-11-30T19:34:29.460Z",
+      "type": "packed",
+      "title": "Packed Blooming Mirrors — 12 kits (BM-12)",
+      "effects": [
+        {
+          "item": "tree-mirror",
+          "delta": -12
+        },
+        {
+          "item": "colored-clay-tool-tray",
+          "delta": -2
+        },
+        {
+          "item": "white-clay",
+          "delta": -12
+        },
+        {
+          "item": "grass-pack-of-6",
+          "delta": -2
+        },
+        {
+          "item": "double-sided-tape",
+          "delta": -4
+        },
+        {
+          "item": "tacky-glue",
+          "delta": -6
+        },
+        {
+          "item": "scissors",
+          "delta": -6
+        },
+        {
+          "item": "bm-name-labels",
+          "delta": -12
+        },
+        {
+          "item": "permanent-markers",
+          "delta": -2
+        },
+        {
+          "item": "bm-placemat",
+          "delta": -12
+        },
+        {
+          "item": "grass-template",
+          "delta": -12
+        },
+        {
+          "item": "bm-instructions",
+          "delta": -12
+        }
+      ],
+      "undone": false,
+      "craftId": "bm",
+      "kits": 12,
+      "recipe": [
+        {
+          "item": "tree-mirror",
+          "name": "Tree Mirror",
+          "qty": 12,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "colored-clay-tool-tray",
+          "name": "Clay Tray + 6 Picks",
+          "qty": 2,
+          "per6": 1,
+          "per": 6
+        },
+        {
+          "item": "white-clay",
+          "name": "White Clay",
+          "qty": 12,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "grass-pack-of-6",
+          "name": "Grass (pack of 6)",
+          "qty": 2,
+          "per6": 1,
+          "per": 6
+        },
+        {
+          "item": "double-sided-tape",
+          "name": "Double Sided tape",
+          "qty": 4,
+          "per6": 2,
+          "per": 6
+        },
+        {
+          "item": "tacky-glue",
+          "name": "Tacky Glue",
+          "qty": 6,
+          "per6": 3,
+          "per": 6
+        },
+        {
+          "item": "scissors",
+          "name": "Scissors",
+          "qty": 6,
+          "per6": 3,
+          "per": 6
+        },
+        {
+          "item": "bm-name-labels",
+          "name": "BM Name Labels",
+          "qty": 12,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "permanent-markers",
+          "name": "Permanent Markers",
+          "qty": 2,
+          "per6": 1,
+          "per": 6
+        },
+        {
+          "item": "bm-placemat",
+          "name": "BM Placemat",
+          "qty": 12,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "grass-template",
+          "name": "Grass Template",
+          "qty": 12,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "bm-instructions",
+          "name": "BM Instructions",
+          "qty": 12,
+          "per6": 6,
+          "per": 6
+        }
+      ]
+    },
+    {
+      "id": "hmx3o2ul0zc7kv",
+      "ts": "2026-11-30T19:34:29.460Z",
+      "type": "packed",
+      "title": "Packed Blooming Mirrors — 48 kits (BM-48)",
+      "effects": [
+        {
+          "item": "tree-mirror",
+          "delta": -48
+        },
+        {
+          "item": "colored-clay-tool-tray",
+          "delta": -8
+        },
+        {
+          "item": "white-clay",
+          "delta": -48
+        },
+        {
+          "item": "grass-pack-of-6",
+          "delta": -8
+        },
+        {
+          "item": "double-sided-tape",
+          "delta": -16
+        },
+        {
+          "item": "tacky-glue",
+          "delta": -24
+        },
+        {
+          "item": "scissors",
+          "delta": -24
+        },
+        {
+          "item": "bm-name-labels",
+          "delta": -48
+        },
+        {
+          "item": "permanent-markers",
+          "delta": -8
+        },
+        {
+          "item": "bm-placemat",
+          "delta": -48
+        },
+        {
+          "item": "grass-template",
+          "delta": -48
+        },
+        {
+          "item": "bm-instructions",
+          "delta": -48
+        }
+      ],
+      "undone": false,
+      "craftId": "bm",
+      "kits": 48,
+      "recipe": [
+        {
+          "item": "tree-mirror",
+          "name": "Tree Mirror",
+          "qty": 48,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "colored-clay-tool-tray",
+          "name": "Clay Tray + 6 Picks",
+          "qty": 8,
+          "per6": 1,
+          "per": 6
+        },
+        {
+          "item": "white-clay",
+          "name": "White Clay",
+          "qty": 48,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "grass-pack-of-6",
+          "name": "Grass (pack of 6)",
+          "qty": 8,
+          "per6": 1,
+          "per": 6
+        },
+        {
+          "item": "double-sided-tape",
+          "name": "Double Sided tape",
+          "qty": 16,
+          "per6": 2,
+          "per": 6
+        },
+        {
+          "item": "tacky-glue",
+          "name": "Tacky Glue",
+          "qty": 24,
+          "per6": 3,
+          "per": 6
+        },
+        {
+          "item": "scissors",
+          "name": "Scissors",
+          "qty": 24,
+          "per6": 3,
+          "per": 6
+        },
+        {
+          "item": "bm-name-labels",
+          "name": "BM Name Labels",
+          "qty": 48,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "permanent-markers",
+          "name": "Permanent Markers",
+          "qty": 8,
+          "per6": 1,
+          "per": 6
+        },
+        {
+          "item": "bm-placemat",
+          "name": "BM Placemat",
+          "qty": 48,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "grass-template",
+          "name": "Grass Template",
+          "qty": 48,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "bm-instructions",
+          "name": "BM Instructions",
+          "qty": 48,
+          "per6": 6,
+          "per": 6
+        }
+      ]
+    },
     {
       "id": "hmwmn09ftoxtqp",
       "ts": "2026-11-18T21:32:24.137Z",
