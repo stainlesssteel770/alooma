@@ -134,71 +134,71 @@
       "threshold": null
     },
     "heart-jewelry-box": {
-      "qty": 726,
+      "qty": 720,
       "threshold": 1000
     },
     "cake-box": {
-      "qty": 244,
+      "qty": 238,
       "threshold": null
     },
     "circle-cardboard": {
-      "qty": 244,
+      "qty": 238,
       "threshold": null
     },
     "parchment-circle": {
-      "qty": 426,
+      "qty": 420,
       "threshold": null
     },
     "plastic-pet-bowl": {
-      "qty": 371,
+      "qty": 365,
       "threshold": null
     },
     "cream-circle-tray": {
-      "qty": 278,
+      "qty": 277,
       "threshold": 1000
     },
     "sprinkles-pack": {
-      "qty": 82,
+      "qty": 81,
       "threshold": 1000
     },
     "faux-cherries-bag": {
-      "qty": 671,
+      "qty": 670,
       "threshold": 1000
     },
     "glue-dots": {
-      "qty": 326,
+      "qty": 325,
       "threshold": null
     },
     "popsicle-stick": {
-      "qty": 1876,
+      "qty": 1870,
       "threshold": null
     },
     "ck-placemat": {
-      "qty": 1410,
+      "qty": 1404,
       "threshold": null
     },
     "printed-posters": {
-      "qty": 284,
+      "qty": 283,
       "threshold": null
     },
     "poster-stands": {
-      "qty": 1988,
+      "qty": 1985,
       "threshold": null
     },
     "ck-name-labels": {
-      "qty": 3409,
+      "qty": 3403,
       "threshold": null
     },
     "apron": {
-      "qty": -24,
+      "qty": -30,
       "threshold": 1000
     },
     "gloves": {
-      "qty": 7226,
+      "qty": 7220,
       "threshold": 1000
     },
     "ck-instructions": {
-      "qty": 1404,
+      "qty": 1398,
       "threshold": null
     },
     "mi-frames": {
@@ -238,7 +238,7 @@
       "threshold": null
     },
     "scissors": {
-      "qty": 1090,
+      "qty": 1088,
       "threshold": null
     },
     "tacky-glue": {
@@ -246,7 +246,7 @@
       "threshold": null
     },
     "permanent-markers": {
-      "qty": 82,
+      "qty": 81,
       "threshold": null
     },
     "dreidel-cutter": {
@@ -259,6 +259,228 @@
     }
   },
   "history": [
+    {
+      "id": "hmx971rnqlse26",
+      "ts": "2026-12-04T16:24:22.598Z",
+      "type": "packed",
+      "title": "Packed The Cakery — 6 kits (CAK-6)",
+      "effects": [
+        {
+          "item": "heart-jewelry-box",
+          "delta": -6
+        },
+        {
+          "item": "cake-box",
+          "delta": -6
+        },
+        {
+          "item": "circle-cardboard",
+          "delta": -6
+        },
+        {
+          "item": "parchment-circle",
+          "delta": -6
+        },
+        {
+          "item": "plastic-pet-bowl",
+          "delta": -6
+        },
+        {
+          "item": "cream-circle-tray",
+          "delta": -1
+        },
+        {
+          "item": "sprinkles-pack",
+          "delta": -1
+        },
+        {
+          "item": "faux-cherries-bag",
+          "delta": -1
+        },
+        {
+          "item": "scissors",
+          "delta": -2
+        },
+        {
+          "item": "glue-dots",
+          "delta": -1
+        },
+        {
+          "item": "popsicle-stick",
+          "delta": -6
+        },
+        {
+          "item": "ck-placemat",
+          "delta": -6
+        },
+        {
+          "item": "printed-posters",
+          "delta": -1
+        },
+        {
+          "item": "poster-stands",
+          "delta": -3
+        },
+        {
+          "item": "ck-name-labels",
+          "delta": -6
+        },
+        {
+          "item": "permanent-markers",
+          "delta": -1
+        },
+        {
+          "item": "apron",
+          "delta": -6
+        },
+        {
+          "item": "gloves",
+          "delta": -6
+        },
+        {
+          "item": "ck-instructions",
+          "delta": -6
+        }
+      ],
+      "undone": false,
+      "craftId": "cak",
+      "kits": 6,
+      "recipe": [
+        {
+          "item": "heart-jewelry-box",
+          "name": "Heart Jewelry Box",
+          "qty": 6,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "cake-box",
+          "name": "Cake box",
+          "qty": 6,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "circle-cardboard",
+          "name": "Circle cardboard",
+          "qty": 6,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "parchment-circle",
+          "name": "Parchment (circle)",
+          "qty": 6,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "plastic-pet-bowl",
+          "name": "Plastic pet bowl",
+          "qty": 6,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "cream-circle-tray",
+          "name": "Cream circle tray",
+          "qty": 1,
+          "per6": 1,
+          "per": 6
+        },
+        {
+          "item": "sprinkles-pack",
+          "name": "Sprinkles (pack)",
+          "qty": 1,
+          "per6": 1,
+          "per": 6
+        },
+        {
+          "item": "faux-cherries-bag",
+          "name": "Faux cherries bag",
+          "qty": 1,
+          "per6": 1,
+          "per": 6
+        },
+        {
+          "item": "scissors",
+          "name": "Scissors",
+          "qty": 2,
+          "per6": 2,
+          "per": 6
+        },
+        {
+          "item": "glue-dots",
+          "name": "Glue dots",
+          "qty": 1,
+          "per6": 1,
+          "per": 6
+        },
+        {
+          "item": "popsicle-stick",
+          "name": "Popsicle stick",
+          "qty": 6,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "ck-placemat",
+          "name": "CK Placemat",
+          "qty": 6,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "printed-posters",
+          "name": "Printed Posters (set of 3)",
+          "qty": 1,
+          "per6": 1,
+          "per": 6
+        },
+        {
+          "item": "poster-stands",
+          "name": "Poster stands (for quotes)",
+          "qty": 3,
+          "per6": 3,
+          "per": 6
+        },
+        {
+          "item": "ck-name-labels",
+          "name": "CK Name labels",
+          "qty": 6,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "permanent-markers",
+          "name": "Permanent Markers",
+          "qty": 1,
+          "per6": 1,
+          "per": 6
+        },
+        {
+          "item": "apron",
+          "name": "Apron",
+          "qty": 6,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "gloves",
+          "name": "Gloves",
+          "qty": 6,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "ck-instructions",
+          "name": "CK Instructions",
+          "qty": 6,
+          "per6": 6,
+          "per": 6
+        }
+      ]
+    },
     {
       "id": "hmx3o2ul0hidrj",
       "ts": "2026-11-30T19:34:29.460Z",
