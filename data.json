@@ -70,39 +70,39 @@
       "threshold": null
     },
     "jca-frame": {
-      "qty": 1032,
+      "qty": 1020,
       "threshold": 1000
     },
     "clay-tray-a": {
-      "qty": 15,
+      "qty": 14,
       "threshold": null
     },
     "clay-tray-b": {
-      "qty": 83,
+      "qty": 82,
       "threshold": null
     },
     "jca-embellishment-tray": {
-      "qty": 208,
+      "qty": 206,
       "threshold": null
     },
     "bag-with-tools": {
-      "qty": 80,
+      "qty": 78,
       "threshold": null
     },
     "jca-placemats": {
-      "qty": -189,
+      "qty": -201,
       "threshold": null
     },
     "parchment-paper": {
-      "qty": 692,
+      "qty": 680,
       "threshold": null
     },
     "jca-templates": {
-      "qty": 1087,
+      "qty": 1075,
       "threshold": null
     },
     "jca-instructions": {
-      "qty": 347,
+      "qty": 343,
       "threshold": null
     },
     "wood-board": {
@@ -250,15 +250,149 @@
       "threshold": null
     },
     "dreidel-cutter": {
-      "qty": -44,
+      "qty": -46,
       "threshold": null
     },
     "dreidel-template": {
-      "qty": -264,
+      "qty": -276,
       "threshold": null
     }
   },
   "history": [
+    {
+      "id": "hmx97ae1r4b5lr",
+      "ts": "2026-12-04T16:31:04.863Z",
+      "type": "packed",
+      "title": "Packed Judaic Clay-Art — 12 kits (JCA-12)",
+      "effects": [
+        {
+          "item": "jca-frame",
+          "delta": -12
+        },
+        {
+          "item": "clay-tray-a",
+          "delta": -1
+        },
+        {
+          "item": "clay-tray-b",
+          "delta": -1
+        },
+        {
+          "item": "jca-embellishment-tray",
+          "delta": -2
+        },
+        {
+          "item": "bag-with-tools",
+          "delta": -2
+        },
+        {
+          "item": "jca-placemats",
+          "delta": -12
+        },
+        {
+          "item": "parchment-paper",
+          "delta": -12
+        },
+        {
+          "item": "jca-templates",
+          "delta": -12
+        },
+        {
+          "item": "jca-instructions",
+          "delta": -4
+        },
+        {
+          "item": "dreidel-cutter",
+          "delta": -2
+        },
+        {
+          "item": "dreidel-template",
+          "delta": -12
+        }
+      ],
+      "undone": false,
+      "craftId": "jca",
+      "kits": 12,
+      "recipe": [
+        {
+          "item": "jca-frame",
+          "name": "Frame",
+          "qty": 12,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "clay-tray-a",
+          "name": "Clay Tray A",
+          "qty": 1,
+          "per6": 1,
+          "per": 6
+        },
+        {
+          "item": "clay-tray-b",
+          "name": "Clay Tray B",
+          "qty": 1,
+          "per6": 0,
+          "per": 6
+        },
+        {
+          "item": "jca-embellishment-tray",
+          "name": "JCA Embellishment Tray",
+          "qty": 2,
+          "per6": 1,
+          "per": 6
+        },
+        {
+          "item": "bag-with-tools",
+          "name": "Bag with Tools",
+          "qty": 2,
+          "per6": 1,
+          "per": 6
+        },
+        {
+          "item": "jca-placemats",
+          "name": "JCA Placemats",
+          "qty": 12,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "parchment-paper",
+          "name": "1/2 Parchment Paper",
+          "qty": 12,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "jca-templates",
+          "name": "Templates",
+          "qty": 12,
+          "per6": 6,
+          "per": 6
+        },
+        {
+          "item": "jca-instructions",
+          "name": "JCA Instructions",
+          "qty": 4,
+          "per6": 2,
+          "per": 6
+        },
+        {
+          "item": "dreidel-cutter",
+          "name": "Dreidel cutter",
+          "qty": 2,
+          "per6": 1,
+          "per": 6
+        },
+        {
+          "item": "dreidel-template",
+          "name": "Dreidel template",
+          "qty": 12,
+          "per6": 6,
+          "per": 6
+        }
+      ]
+    },
     {
       "id": "hmx975pfvd70x1",
       "ts": "2026-12-04T16:27:26.347Z",
